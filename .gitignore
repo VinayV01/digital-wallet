@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+backend/staticfiles/
+*.sqlite3
+
+# Env
+.env
+.env.local
+
+# Node
+node_modules/
+frontend/dist/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Personal study guide (not for the repository)
+Digital_Wallet_Project_Guide.docx
+~$*.docx
