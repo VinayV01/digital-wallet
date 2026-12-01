@@ -42,4 +42,4 @@ services:
         destination: /index.html
     envVars:
       - key: VITE_API_URL
-        value: "https://digital-wallet-api.onrender.com/api"
+        value: "https://digital-wallet-api-ub9u.onrender.com/api"
